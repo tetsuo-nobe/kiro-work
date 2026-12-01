@@ -369,7 +369,7 @@ python3 hello.py
 
 MCP（Model Context Protocol）サーバーを設定し、Kiro に外部ツールを連携させる方法を体験します。
 
-> ⚠️ **注意**: この手順は Node.js / npx がインストールされている環境でのみ実施できます。環境によっては MCP サーバーが利用できない場合がありますので、その場合はスキップしてください。
+> ⚠️ **注意**: この手順は uvx がインストールされている環境でのみ実施できます。環境によっては uvx が利用できない場合がありますので、その場合はスキップしてください。
 
 ---
 
@@ -385,15 +385,15 @@ MCP（Model Context Protocol）サーバーを設定し、Kiro に外部ツー�
 {
   "mcpServers": {
     "time": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-time"]
+      "command": "uvx",
+      "args": ["mcp-server-time==2026.11.27"]
     }
   }
 }
 ```
 
 2. Kiro が設定ファイルを作成するのを確認します
-3. Kiro の左側で Kiro のアイコンをクリックし、「**MCP SERVERS**」セクションで `time` サーバーが表示され、接続状態（緑のアイコン）になることを確認します
+3. Kiro の左側で Kiro Settings のアイコンをクリックし、「**MCP SERVERS**」セクションで `time` サーバーが表示され、接続状態（緑のアイコン）になることを確認します
    - もし接続されない場合は、サーバー名の横にある再接続アイコンをクリックします
 
 > 💡 **ポイント**: MCP サーバーは `.kiro/settings/mcp.json` に設定します。`npx` コマンドで npm パッケージとして配布されている MCP サーバーを簡単に起動できます。
@@ -487,7 +487,7 @@ def calculate_total(price: int, tax_rate: float) -> float:
 ````
 
 2. Kiro がスキルフォルダとファイルを作成するのを確認します
-3. Kiro の左側で Kiro のアイコンをクリックし、「**AGENT STEERING & SKILLS**」セクションで `python-docstring` スキルが表示されることを確認します
+3. Kiro の左側で Kiro Settings のアイコンをクリックし、「**AGENT STEERING & SKILLS**」セクションで `python-docstring` スキルが表示されることを確認します
 
 > 💡 **ポイント**: スキルは `name` と `description` をフロントマターに定義します。`description` の内容をもとに、Kiro がユーザーのリクエストに合致するスキルを自動的にマッチングして呼び出します。また、チャットで `/python-docstring` と入力して明示的に呼び出すこともできます。
 
@@ -573,7 +573,7 @@ calculator.py の全ての関数に docstring を追加してください。
 ```
 
 2. Kiro がフックファイル（`.kiro/hooks/` 配下）を作成するのを確認します
-3. Kiro の左側で Kiro のアイコンをクリックし、「**AGENT HOOKS**」セクションにフックが表示されることを確認します
+3. Kiro の左側で Kiro Settings のアイコンをクリックし、「**AGENT HOOKS**」セクションにフックが表示されることを確認します
 
 > 💡 **ポイント**: フックは `.kiro/hooks/` フォルダに JSON ファイルとして保存されます。トリガー（いつ実行するか）とアクション（何を実行するか）を定義します。
 
