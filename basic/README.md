@@ -181,6 +181,11 @@ practice-b フォルダに、index.html、style.css、script.js の 3 ファイ�
 ```
 
 3. ファイルの編集後に Kiro が一時停止し、変更を承認するか拒否するかを求められることを確認します
+
+<img width="600" height="303" alt="image" src="https://github.com/user-attachments/assets/71182f70-13ef-41ae-a79d-3f275a1b5a97" />
+
+
+
 4. 変更内容を確認して、承認します
 5. （任意）もう一度同じ指示を `practice-c` フォルダで実行し、今度は変更を拒否します。拒否した変更が反映されないことを確認します
 
