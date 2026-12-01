@@ -124,7 +124,11 @@ description: 日本語での応答・ドキュメント作成・コードコメ�
 
 ```
 
-Kiro の左側で Kiro のアイコンをクリックして、「AGENT STEERING & SKILLS」の「Global」の下に `messages-in-japanese.md` が存在することを確認します。
+Kiro の左側で Kiro Settings のアイコン（下図）をクリックして、「AGENT STEERING & SKILLS」の「Global」の下に `messages-in-japanese.md` が存在することを確認します。
+
+<img width="174" height="52" alt="image" src="https://github.com/user-attachments/assets/de159167-5e18-44db-8f19-9a3b9b3b358d" />
+
+
 
 > 💡 **ポイント**: これ以降、Kiro は日本語でコメントを書き、日本語で応答してくれるようになります。ステアリングはプロジェクト単位で設定でき、チーム全員で共有できます。
 
